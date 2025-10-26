@@ -1,0 +1,10 @@
+.blog-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.no-posts {
+  text-align: center;
+  color: #777;
+  font-style: italic;
+}

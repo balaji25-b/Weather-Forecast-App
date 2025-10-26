@@ -1,0 +1,47 @@
+.blog-form {
+  margin-bottom: 30px;
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+label {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+input[type="text"],
+textarea {
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  resize: vertical;
+}
+.input-error {
+  border-color: #e74c3c;
+}
+.error-msg {
+  color: #e74c3c;
+  margin-top: 4px;
+  font-size: 0.875rem;
+}
+.form-actions {
+  display: flex;
+  gap: 12px;
+}
+button {
+  padding: 10px 20px;
+  background: #1e88e5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.cancel-btn {
+  background: #555;
+}
+button:hover {
+  opacity: 0.9;
+}
